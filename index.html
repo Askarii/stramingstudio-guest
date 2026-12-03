@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Join the recording · StreamStudio</title>
+    <style>:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--bg:#0e0f13;--panel:#171922;--line:#2a2d3a;--text:#eef0f6;--muted:#9aa0b4;--accent:#7a66ee;--danger:#d8394a}*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:var(--bg);color:var(--text);place-items:center;padding:16px;font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;display:grid}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;gap:14px;width:min(520px,100%);padding:22px;display:grid}h1{margin:0;font-size:20px}p{color:var(--muted);margin:0}.brand{align-items:center;gap:8px;font-weight:700;display:flex}.brand i{background:linear-gradient(135deg,#7a66ee,#ff5ca8);border-radius:6px;width:18px;height:18px}video{aspect-ratio:16/9;object-fit:cover;background:#000;border-radius:10px;width:100%;display:block}#preview,#self{transform:scaleX(-1)}label{color:var(--muted);gap:5px;font-size:13px;display:grid}input[type=text]{border:1px solid var(--line);color:var(--text);font:inherit;background:#1f2230;border-radius:9px;padding:10px 12px}input[type=text]:focus{outline:2px solid var(--accent)}.row{flex-wrap:wrap;gap:10px;display:flex}button{font:inherit;border:1px solid var(--line);color:var(--text);cursor:pointer;background:#1f2230;border-radius:10px;padding:10px 16px;font-weight:600}button.main{background:var(--accent);border-color:var(--accent);color:#fff;flex:1}button.off{background:#3a1e25;border-color:#6a2a36}button.leave{background:var(--danger);border-color:var(--danger);color:#fff}button:disabled{opacity:.5;cursor:default}.msg{color:#ffb86b}.note{font-size:12.5px}body.live{padding:0;display:block}#call{grid-template-rows:1fr auto;height:100%;display:none}body.live #call{display:grid}body.live .card{display:none}#stage{background:#000;min-height:0;position:relative}#program{object-fit:contain;aspect-ratio:auto;border-radius:0;width:100%;height:100%}#self{border:2px solid #ffffff40;width:min(22vw,220px);position:absolute;bottom:14px;right:14px}#bar{background:var(--panel);border-top:1px solid var(--line);flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;padding:12px;display:flex}#status{color:var(--muted);margin-right:8px;font-size:13px}</style>
+    <script type="module" crossorigin src="./assets/index-CyWgdJN8.js"></script>
+  </head>
+  <body>
+    <main class="card">
+      <div class="brand"><i></i> StreamStudio</div>
+      <h1 id="title">Join the recording</h1>
+      <p id="lead">You are about to join with your camera and microphone.</p>
+      <video id="preview" autoplay muted playsinline></video>
+      <label>
+        Your name
+        <input id="name" type="text" maxlength="24" placeholder="Shown on your picture" autocomplete="nickname" />
+      </label>
+      <div class="row">
+        <button id="camBtn" type="button">Camera on</button>
+        <button id="micBtn" type="button">Microphone on</button>
+      </div>
+      <p id="msg" class="msg" hidden></p>
+      <div class="row">
+        <button id="join" class="main" type="button" disabled>Join</button>
+      </div>
+      <p class="note">The host may record or live-stream what you show and say. Wear headphones if you can.</p>
+    </main>
+
+    <section id="call">
+      <div id="stage">
+        <video id="program" autoplay playsinline></video>
+        <video id="self" autoplay muted playsinline></video>
+      </div>
+      <div id="bar">
+        <span id="status">Connected</span>
+        <button id="camBtn2" type="button">Camera on</button>
+        <button id="micBtn2" type="button">Microphone on</button>
+        <button id="leave" class="leave" type="button">Leave</button>
+      </div>
+    </section>
+  </body>
+</html>
